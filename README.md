@@ -1,5 +1,5 @@
 # ✨ Hi, I'm Bea! ✨
-Meus Novos repositórios estão em minha organização! Veja aqui -> https://github.com/Athena-Softwares
+
 
 
 ![Karanalpe Status](https://github-readme-stats.vercel.app/api?username=Bxzatto&theme=radical&show_icons=true)
